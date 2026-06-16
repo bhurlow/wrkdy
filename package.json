@@ -1,0 +1,22 @@
+{
+  "name": "wrkdy",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "wrkdy": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.4.1"
+  }
+}
