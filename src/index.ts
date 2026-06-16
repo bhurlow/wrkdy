@@ -162,6 +162,8 @@ function mountMenu(
     showDescription: true,
     wrapSelection: true,
     flexGrow: 1,
+    focusedBackgroundColor: "transparent",
+    selectedBackgroundColor: "transparent",
   });
   body.add(select);
   renderer.root.add(root);
@@ -202,6 +204,8 @@ function mountPickClient(
     options,
     showDescription: true,
     flexGrow: 1,
+    focusedBackgroundColor: "transparent",
+    selectedBackgroundColor: "transparent",
   });
   body.add(select);
   renderer.root.add(root);
@@ -429,6 +433,8 @@ function mountConfirm(
     options,
     marginTop: 1,
     minHeight: 4,
+    focusedBackgroundColor: "transparent",
+    selectedBackgroundColor: "transparent",
   });
   body.add(select);
   renderer.root.add(root);
@@ -482,6 +488,8 @@ function mountSaved(
     options,
     marginTop: 1,
     minHeight: 4,
+    focusedBackgroundColor: "transparent",
+    selectedBackgroundColor: "transparent",
   });
   body.add(select);
   renderer.root.add(root);
